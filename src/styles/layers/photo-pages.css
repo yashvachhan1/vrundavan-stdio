@@ -1,0 +1,255 @@
+.v.px .wp-hero > video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .pp-wh {
+  padding-bottom: 0;
+}
+.v.px .pp-ws {
+  padding-top: clamp(18px, 2.4vw, 32px);
+}
+.v.px .pp-sn {
+  right: 14px;
+  bottom: 14px;
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 13px;
+}
+.v.px .pp-pls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(18px, 2.4vw, 32px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .pp-pl {
+  position: relative;
+  display: block;
+  height: clamp(420px, 74vh, 760px);
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  cursor: pointer;
+  text-align: left;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .pp-pl img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v.px .pp-pl:hover img {
+  transform: scale(1.04);
+}
+.v.px .pp-pl:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 45%, rgba(0, 23, 48, 0.88) 100%);
+  pointer-events: none;
+}
+.v.px .pp-pt {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  gap: 6px;
+  padding: clamp(20px, 3.4vw, 52px);
+  color: #fff;
+}
+.v.px .pp-pt b {
+  font:
+    500 clamp(36px, 5.2vw, 76px)/1.02 var(--hf),
+    serif;
+  color: #fff;
+}
+.v.px .pp-pt em {
+  font:
+    400 clamp(16px, 1.7vw, 24px)/1.35 'DM Sans',
+    sans-serif;
+  font-style: normal;
+  color: rgba(255, 255, 255, 0.94);
+}
+.v.px .pp-pt .ph {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 10px;
+  border-radius: 99px;
+  font-size: 0.8em;
+}
+.v.px .pp-go {
+  position: absolute;
+  right: clamp(16px, 2.6vw, 40px);
+  bottom: clamp(16px, 2.6vw, 40px);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 99px;
+  background: #fbf9f4;
+  color: #002f5b;
+  font:
+    700 15px 'DM Sans',
+    sans-serif;
+  transition:
+    background 0.3s,
+    transform 0.35s;
+}
+.v.px .pp-pl:hover .pp-go {
+  background: #dcc095;
+  transform: translateY(-2px);
+}
+@media (max-width: 900px) {
+  .v.px .pp-pl {
+    height: min(125vw, 640px);
+  }
+  .v.px .pp-go {
+    display: none;
+  }
+}
+.v.px .pp-ws {
+  overflow: hidden;
+  display: grid;
+  gap: 12px;
+  padding: 12px 0 clamp(56px, 8vw, 110px);
+}
+.v.px .pp-row {
+  overflow: hidden;
+}
+.v.px .pp-tr {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  animation: ppm 70s linear infinite;
+}
+.v.px .pp-row.b .pp-tr {
+  animation-direction: reverse;
+  animation-duration: 85s;
+}
+.v.px .pp-ws:hover .pp-tr {
+  animation-play-state: paused;
+}
+@keyframes ppm {
+  to {
+    transform: translateX(calc(-50% - 6px));
+  }
+}
+.v.px .pp-w {
+  position: relative;
+  flex: none;
+  height: clamp(240px, 40vh, 420px);
+  overflow: hidden;
+  border-radius: 26px;
+  cursor: pointer;
+  background: #e9eef4;
+  box-shadow: 0 24px 50px -36px rgba(11, 43, 82, 0.55);
+}
+.v.px .pp-w img {
+  display: block;
+  height: 100%;
+  width: auto;
+  transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v.px .pp-w:hover img {
+  transform: scale(1.05);
+}
+@media (prefers-reduced-motion: reduce) {
+  .v.px .pp-tr {
+    animation: none;
+  }
+  .v.px .pp-row {
+    overflow-x: auto;
+  }
+}
+.v.px .pp-p span b {
+  display: block;
+  font:
+    500 clamp(18px, 1.9vw, 26px) var(--hf),
+    serif;
+  margin-bottom: 2px;
+}
+.v.px .pp-p span {
+  font:
+    500 14px/1.35 'DM Sans',
+    sans-serif;
+}
+.v.px .pp-note {
+  max-width: 1360px;
+  margin: 26px auto 0;
+  text-align: center;
+  font:
+    500 clamp(16px, 1.5vw, 20px) 'DM Sans',
+    sans-serif;
+  color: #2a3a52;
+}
+.v.px .pp-n2 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.v.px .pp-rls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 28px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .pp-rl {
+  position: relative;
+  aspect-ratio: 9/16;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .pp-rl video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .pp-bp {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  height: 100%;
+}
+.v.px .pp-bp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 900px) {
+  .v.px .wp-hero > .wp-snd {
+    bottom: auto;
+    top: 78px;
+    right: 16px;
+  }
+  .v.px .pp-w {
+    height: clamp(190px, 30vh, 260px);
+    border-radius: 20px;
+  }
+  .v.px .pp-rls {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0 4px 8px;
+    margin: 0 -4px;
+    scrollbar-width: none;
+  }
+  .v.px .pp-rl {
+    flex: 0 0 68%;
+    scroll-snap-align: center;
+    border-radius: 24px;
+  }
+}

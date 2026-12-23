@@ -1,0 +1,80 @@
+/*
+ * One header and one footer for the whole site. Every page loads this file last,
+ * so change header or footer sizes and positions here, not in a page's own styles.
+ * --edge keeps the logo, buttons and footer within 1720px, 28px from the screen edge.
+ */
+:root {
+  --edge: max(28px, calc((100% - 1720px) / 2));
+}
+@media (max-width: 600px) {
+  :root {
+    --edge: max(18px, calc((100% - 1720px) / 2));
+  }
+}
+
+/* header */
+.v.v.v .bar {
+  position: fixed;
+  z-index: 1999998500;
+  top: 20px;
+  left: var(--edge);
+  right: var(--edge);
+  padding: 0;
+  transition:
+    translate 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.35s;
+}
+.v.v.v .bar.away {
+  translate: 0 -90px;
+  opacity: 0;
+  pointer-events: none;
+}
+.vhd {
+  padding-left: var(--edge);
+  padding-right: var(--edge);
+}
+.vmb {
+  right: var(--edge);
+}
+
+/* footer */
+.v.v .foot.vft {
+  margin-top: 56px;
+  padding-left: var(--edge);
+  padding-right: var(--edge);
+}
+.v .vft .vfi,
+.v .vft .vfp,
+.v .vft .vfs,
+.v .vft .vfz {
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* footer: row of page links */
+.v .vft .vfp {
+  margin-top: 40px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(246, 243, 238, 0.14);
+}
+.v .vft .vfp ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  font-size: 14px;
+}
+.v .vft .vfp li a:hover {
+  padding-left: 0;
+}
+.v .vft .vfp + .vfs {
+  margin-top: 22px;
+}
+
+/* very small phones: room between the logo and the WhatsApp button */
+@media (max-width: 380px) {
+  .v.v.v .bar .btn {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}

@@ -1,0 +1,82 @@
+/*
+ * Photo, film and hero sections that line up with the header on large screens
+ * (--edge is set in header-footer.css). Text, forms, prices and small cards are
+ * left out on purpose: they read better at their own width.
+ */
+@media (min-width: 1200px) {
+  /* first screen */
+  .v.px .px-top:not(.wp-top) {
+    padding-left: var(--edge);
+    padding-right: var(--edge);
+  }
+  .v.px :is(.px-strip, .px-hero, .pb-hero, .px-last) {
+    max-width: none;
+  }
+  .v.px .wp-hc {
+    max-width: none;
+    padding-left: var(--edge);
+    padding-right: var(--edge);
+  }
+
+  /* sections, and the photo and film blocks inside them */
+  .v.px .sec.px-sec:not(.pb-sec) {
+    max-width: none;
+    padding-left: var(--edge);
+    padding-right: var(--edge);
+  }
+  .v.px .sec.px-lastw {
+    padding-left: var(--edge);
+    padding-right: var(--edge);
+  }
+  .v.px
+    :is(
+      .wp-rs,
+      .wp-v,
+      .wp-ms,
+      .wp-pk,
+      .wp-br,
+      .pp-pls,
+      .cc-fs,
+      .ga-fs,
+      .ga-cs,
+      .al-w,
+      .fr-hs,
+      .fr-tz,
+      .fr-rs,
+      .nx-wall,
+      .nx-tl,
+      .nx-bn,
+      .nx-ct,
+      .nx-jg,
+      .ab3-t,
+      .ab-dd,
+      .ab3-2,
+      .ab-map
+    ) {
+    max-width: none;
+  }
+
+  /* the closing photo grows in height too, so faces are not cut off */
+  .v.px .px-last {
+    min-height: clamp(560px, 46vw, 820px);
+  }
+
+  /* price cards keep their size inside the wider section */
+  .v.px .px-grid {
+    max-width: 1360px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* home: "What we shoot", films and the pre-wedding photo wall */
+  .v:not(.px) .sec:is(.ww, [data-gallery], :has(> .grow)) {
+    padding-left: var(--edge);
+    padding-right: var(--edge);
+  }
+  .v:not(.px) .wg {
+    max-width: none;
+  }
+  .v.v.v.v.v [data-gallery] .vm {
+    width: 100%;
+  }
+}

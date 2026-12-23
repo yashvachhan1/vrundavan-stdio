@@ -1,0 +1,519 @@
+/* wedding photography page */
+.v.px [hidden] {
+  display: none !important;
+}
+.v.px .wp-top {
+  padding: 0;
+}
+.v.px .wp-hero {
+  position: relative;
+  height: 100svh;
+  min-height: 600px;
+  max-height: 1000px;
+  background: #0b2b52;
+  overflow: hidden;
+}
+.v.px .wp-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .wp-hero:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 23, 48, 0.35) 0,
+    rgba(0, 23, 48, 0) 28%,
+    rgba(0, 23, 48, 0.3) 55%,
+    rgba(0, 23, 48, 0.9) 100%
+  );
+}
+.v.px .wp-hc {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 clamp(22px, 4vw, 56px) clamp(34px, 6vw, 80px);
+  color: #f6f3ee;
+}
+.v.px .wp-hc h1 {
+  max-width: 15ch;
+  font-size: clamp(40px, 6.2vw, 92px);
+  line-height: 1.02;
+  color: #fff;
+}
+.v.px .wp-hc p {
+  margin-top: 16px;
+  font-size: clamp(17px, 1.6vw, 22px);
+  color: rgba(246, 243, 238, 0.95);
+}
+.v.px .wp-b {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.v.px .wp-rs {
+  display: grid;
+  gap: clamp(18px, 2.4vw, 32px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .wp-r {
+  margin: 0;
+}
+.v.px .wp-ri {
+  position: relative;
+  height: clamp(420px, 74vh, 760px);
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .wp-ri img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v.px .wp-r:hover .wp-ri img {
+  transform: scale(1.03);
+}
+.v.px .wp-ri:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 45%, rgba(0, 23, 48, 0.88) 100%);
+  pointer-events: none;
+}
+.v.px .wp-r figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  gap: 6px;
+  padding: clamp(20px, 3.4vw, 52px);
+  color: #fff;
+}
+.v.px .wp-r figcaption i {
+  font:
+    500 clamp(16px, 1.6vw, 22px) var(--hf),
+    serif;
+  font-style: normal;
+  color: #ecd6ae;
+  letter-spacing: 0.08em;
+}
+.v.px .wp-r figcaption b {
+  font:
+    500 clamp(36px, 5.2vw, 76px)/1.02 var(--hf),
+    serif;
+  color: #fff;
+}
+.v.px .wp-r figcaption span {
+  font-size: clamp(16px, 1.7vw, 24px);
+  color: rgba(255, 255, 255, 0.94);
+}
+.v.px .wp-v {
+  position: relative;
+  max-width: 1360px;
+  height: clamp(420px, 74vh, 760px);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .wp-v video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .wp-v:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 55%, rgba(0, 23, 48, 0.75) 100%);
+  pointer-events: none;
+}
+.v.px .wp-vt {
+  position: absolute;
+  left: clamp(20px, 3.4vw, 52px);
+  bottom: clamp(20px, 3.4vw, 52px);
+  z-index: 2;
+  font:
+    500 clamp(16px, 1.7vw, 24px) 'DM Sans',
+    sans-serif;
+  color: #fff;
+}
+.v.px .wp-snd {
+  position: absolute;
+  right: clamp(16px, 2.6vw, 40px);
+  bottom: clamp(16px, 2.6vw, 40px);
+  z-index: 3;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 99px;
+  background: #fbf9f4;
+  color: #002f5b;
+  font:
+    700 14px 'DM Sans',
+    sans-serif;
+  cursor: pointer;
+}
+.v.px .wp-snd[aria-pressed='true'] {
+  background: #dcc095;
+}
+.v.px .wp-ms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.4vw, 32px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .wp-m {
+  position: relative;
+  display: block;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #e9eef4;
+  cursor: pointer;
+  text-align: left;
+}
+.v.px .wp-m img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v.px .wp-m:hover img {
+  transform: scale(1.05);
+}
+.v.px .wp-m:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 55%, rgba(0, 23, 48, 0.88) 100%);
+}
+.v.px .wp-m span {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 16px;
+  z-index: 2;
+  font:
+    600 15px/1.35 'DM Sans',
+    sans-serif;
+  color: #fff;
+}
+.v.px .wp-m .ph {
+  color: #0b2b52;
+  background: rgba(251, 249, 244, 0.92);
+}
+.v.px .wp-pk {
+  position: relative;
+  max-width: 1360px;
+  height: clamp(420px, 74vh, 760px);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .wp-pk > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .wp-pk:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 30%, rgba(0, 23, 48, 0.9) 100%);
+}
+.v.px .wp-pc {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: clamp(20px, 3.4vw, 46px);
+  color: #fff;
+}
+.v.px .wp-pc {
+  display: grid;
+  gap: 6px;
+  padding: clamp(20px, 3.4vw, 52px);
+}
+.v.px .wp-pc p {
+  font:
+    500 clamp(36px, 5.2vw, 76px)/1.02 var(--hf),
+    serif;
+}
+.v.px .wp-pc b {
+  display: block;
+  font:
+    500 clamp(28px, 3.4vw, 48px)/1.1 var(--hf),
+    serif;
+  color: #ecd6ae;
+}
+.v.px .wp-pc span {
+  font-size: clamp(16px, 1.7vw, 24px);
+  color: rgba(255, 255, 255, 0.94);
+}
+.v.px .wp-add {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 1360px;
+  margin: 22px auto 0;
+  padding: 0;
+  list-style: none;
+}
+.v.px .wp-add li {
+  padding: 12px 20px;
+  border-radius: 99px;
+  background: #fffdf9;
+  box-shadow: 0 0 0 1px rgba(214, 200, 176, 0.7);
+  font:
+    500 15px 'DM Sans',
+    sans-serif;
+  color: #2a3a52;
+}
+.v.px .wp-add b {
+  margin-left: 6px;
+  color: #0b2b52;
+}
+.v.px .row {
+  display: flex;
+  justify-content: center;
+}
+.v.px [data-wadd][aria-pressed='true'] {
+  background: #dcc095;
+  border-color: #dcc095;
+  color: #002f5b;
+}
+.v.px .wp-br {
+  position: relative;
+  max-width: 1360px;
+  height: clamp(420px, 74vh, 760px);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .wp-bp {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  height: 100%;
+}
+.v.px .wp-bp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .wp-br:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 30%, rgba(0, 23, 48, 0.92) 100%);
+  pointer-events: none;
+}
+.v.px .wp-bc {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  padding: clamp(20px, 3.4vw, 52px);
+  color: #fff;
+}
+.v.px .wp-bc h2 {
+  font:
+    500 clamp(36px, 5.2vw, 76px)/1.02 var(--hf),
+    serif;
+  color: #fff;
+}
+.v.px .wp-bc b {
+  display: block;
+  font:
+    500 clamp(28px, 3.4vw, 48px)/1.1 var(--hf),
+    serif;
+  color: #ecd6ae;
+}
+.v.px .wp-bc p {
+  margin-bottom: 14px;
+  font-size: clamp(16px, 1.7vw, 24px);
+}
+.v.px .wp-q {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  max-width: 20ch;
+  padding: clamp(20px, 3.4vw, 52px);
+  font:
+    500 clamp(36px, 5.2vw, 76px)/1.02 var(--hf),
+    serif;
+  color: #fff;
+}
+.v.px .wp-more {
+  position: absolute;
+  right: clamp(16px, 2.6vw, 40px);
+  bottom: clamp(16px, 2.6vw, 40px);
+  z-index: 3;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 99px;
+  background: #fbf9f4;
+  color: #002f5b;
+  font:
+    700 15px 'DM Sans',
+    sans-serif;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    transform 0.35s;
+}
+.v.px .wp-more:hover {
+  background: #dcc095;
+  transform: translateY(-2px);
+}
+.wlb.wlb .wlp,
+.wlb.wlb .wln {
+  top: 50%;
+  margin-top: -26px;
+  width: 52px;
+  height: 52px;
+  line-height: 50px;
+  font-size: 30px;
+}
+.wlb.wlb .wlp {
+  left: 16px;
+  right: auto;
+}
+.wlb.wlb .wln {
+  right: 16px;
+}
+.wlb .wlc {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  text-align: center;
+  font:
+    700 14px 'DM Sans',
+    sans-serif;
+  color: #fff;
+}
+.wlb.single .wlp,
+.wlb.single .wln,
+.wlb.single .wlc {
+  display: none;
+}
+.wlb.wlb {
+  position: fixed;
+  inset: 0;
+  z-index: 1999999500;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(0, 23, 48, 0.88);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.35s,
+    visibility 0s 0.35s;
+}
+.wlb.wlb.on {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.35s;
+}
+.wlb img {
+  max-width: min(1100px, 100%);
+  max-height: 88vh;
+  border-radius: 20px;
+  object-fit: contain;
+}
+.wlb button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  color: #002f5b;
+  font: 400 28px/46px sans-serif;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .v.px .wp-ms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .v.px .wp-ri {
+    height: min(125vw, 640px);
+  }
+  .v.px .wp-pk,
+  .v.px .wp-br,
+  .v.px .wp-v {
+    height: min(125vw, 640px);
+  }
+  .v.px .wp-bp {
+    grid-template-columns: 1fr 1fr;
+  }
+  .v.px .wp-hero {
+    height: 100svh;
+  }
+}
+@media (max-width: 700px) {
+  .v.px .wp-r figcaption {
+    padding-bottom: 84px;
+  }
+  .v.px .wp-vt {
+    right: 150px;
+    line-height: 1.25;
+  }
+}
+@media (max-width: 560px) {
+  .v.px .wp-ms {
+    gap: 12px;
+  }
+  .v.px .wp-m {
+    border-radius: 20px;
+  }
+  .v.px .wp-m span {
+    font-size: 12.5px;
+    left: 12px;
+    right: 12px;
+  }
+  .v.px .wp-add li {
+    width: 100%;
+    text-align: center;
+  }
+}

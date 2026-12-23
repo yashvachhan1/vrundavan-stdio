@@ -1,0 +1,173 @@
+/*
+ * Main menu. From 1100px the links sit in the header row; below that the round
+ * menu button opens the same links in a panel. site-menu.js uses the same 1100px.
+ */
+.snav {
+  display: none;
+}
+
+@media (min-width: 1100px) {
+  .vmb.vmb,
+  .vmn.vmn {
+    display: none;
+  }
+  .v.v .bar .btn,
+  .vhd.vhd a.wa {
+    margin-right: 0;
+  }
+
+  .snav.snav {
+    display: block;
+    padding: 5px;
+    border-radius: 99px;
+    font:
+      600 15px/1.2 'DM Sans',
+      system-ui,
+      sans-serif;
+  }
+  /* over photos: the same light glass as the buttons */
+  .bar .snav.snav {
+    background: rgba(251, 249, 244, 0.82);
+    -webkit-backdrop-filter: blur(16px) saturate(170%);
+    backdrop-filter: blur(16px) saturate(170%);
+    box-shadow:
+      inset 0 0 0 0.5px rgba(255, 255, 255, 0.75),
+      0 6px 22px -8px rgba(0, 47, 91, 0.45);
+  }
+  .snav.snav ul {
+    display: flex;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .snav.snav li {
+    position: relative;
+    margin: 0;
+    padding: 0;
+  }
+  .snav.snav a,
+  .snav.snav button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 40px;
+    margin: 0;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 99px;
+    background: none;
+    color: #002f5b;
+    font: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background 0.25s,
+      color 0.25s;
+  }
+  .snav.snav a:not([aria-current]):hover,
+  .snav.snav .has:hover > button:not([data-current]),
+  .snav.snav .has:focus-within > button:not([data-current]) {
+    background: rgba(0, 47, 91, 0.08);
+  }
+  .snav.snav :is(a, button):focus-visible {
+    outline: 2px solid #a98650;
+    outline-offset: -2px;
+  }
+  .snav.snav > ul > li > a[aria-current],
+  .snav.snav > ul > li > button[data-current] {
+    background: #002f5b;
+    color: #fff;
+  }
+  .snav.snav button:after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border: solid currentColor;
+    border-width: 0 1.6px 1.6px 0;
+    rotate: 45deg;
+    translate: 0 -2px;
+  }
+
+  /* Services list */
+  .snav.snav .has > ul {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    display: grid;
+    min-width: 250px;
+    padding: 8px;
+    border-radius: 22px;
+    background: #fbf9f4;
+    box-shadow:
+      0 30px 70px -20px rgba(0, 30, 60, 0.45),
+      0 0 0 1px rgba(0, 47, 91, 0.08);
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 -6px;
+    transition:
+      opacity 0.2s,
+      translate 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0s 0.2s;
+  }
+  /* keeps the list open while the pointer crosses the gap */
+  .snav.snav .has > ul:before {
+    content: '';
+    position: absolute;
+    inset: -14px 0 auto;
+    height: 14px;
+  }
+  .snav.snav .has:hover > ul,
+  .snav.snav .has:focus-within > ul {
+    opacity: 1;
+    visibility: visible;
+    translate: 0 0;
+    transition-delay: 0s;
+  }
+  .snav.snav .has > ul a {
+    border-radius: 14px;
+  }
+  .snav.snav .has > ul a[aria-current] {
+    background: rgba(0, 47, 91, 0.08);
+    color: #7a5b28;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1240px) {
+  .snav.snav a,
+  .snav.snav button {
+    padding: 0 10px;
+  }
+}
+
+/* panel on small screens */
+.vmn.vmn .vms p {
+  margin: 6px 14px 2px;
+  font:
+    700 11px 'DM Sans',
+    system-ui,
+    sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #a98650;
+}
+.vmn.vmn .vms {
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(0, 47, 91, 0.1);
+}
+.vmn.vmn a.l {
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+.vmn.vmn .vms a.l span {
+  font-size: 17px;
+}
+.vmn.vmn a.l[aria-current] {
+  background: rgba(0, 47, 91, 0.07);
+}
+@media (prefers-reduced-motion: reduce) {
+  .snav.snav * {
+    transition: none;
+  }
+}

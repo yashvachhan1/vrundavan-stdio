@@ -1,0 +1,115 @@
+.v.px .fr-hs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px) clamp(18px, 2.4vw, 32px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .fr-it .cc-cap {
+  margin-top: 14px;
+}
+.v.px .fr-v {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .fr-v video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .fr-pl {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: 84px;
+  height: 84px;
+  margin: -42px 0 0 -42px;
+  border-radius: 50%;
+  background: #fbf9f4;
+  color: #002f5b;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 16px 40px -12px rgba(0, 23, 48, 0.6);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.3s;
+}
+.v.px .fr-pl svg {
+  width: 34px;
+  height: 34px;
+  fill: currentColor;
+  margin-left: 4px;
+}
+.v.px .fr-pl:hover {
+  transform: scale(1.08);
+  background: #dcc095;
+}
+.v.px .fr-v.on .fr-pl {
+  display: none;
+}
+.v.px .fr-tz {
+  display: flex;
+  gap: clamp(16px, 2vw, 28px);
+  max-width: 1360px;
+  margin: 0 auto;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 0 18px;
+  scrollbar-width: none;
+}
+.v.px .fr-tz::-webkit-scrollbar {
+  display: none;
+}
+.v.px .fr-tz .fr-it {
+  flex: 0 0 clamp(290px, 31vw, 440px);
+  scroll-snap-align: start;
+}
+.v.px .fr-rs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.6vw, 22px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .fr-rl {
+  position: relative;
+  aspect-ratio: 9/16;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #0b2b52;
+  box-shadow: 0 24px 50px -36px rgba(11, 43, 82, 0.55);
+}
+.v.px .fr-rl video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 900px) {
+  .v.px .fr-hs {
+    grid-template-columns: 1fr;
+  }
+  .v.px .fr-v {
+    border-radius: 24px;
+  }
+  .v.px .fr-pl {
+    width: 68px;
+    height: 68px;
+    margin: -34px 0 0 -34px;
+  }
+  .v.px .fr-rs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .v.px .fr-rl {
+    border-radius: 18px;
+  }
+}

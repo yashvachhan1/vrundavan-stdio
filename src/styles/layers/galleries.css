@@ -1,0 +1,235 @@
+.v.px .ga-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 3px;
+  background: #0b2b52;
+}
+.v.px .ga-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v.px .ga-fs {
+  display: grid;
+  gap: 10px;
+  max-width: 1360px;
+  margin: 0 auto 26px;
+}
+.v.px .ga-fl {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.v.px .ga-fl button {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 99px;
+  background: #fffdf9;
+  box-shadow: 0 0 0 1px rgba(214, 200, 176, 0.8);
+  font:
+    600 13px 'DM Sans',
+    sans-serif;
+  color: #2a3a52;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+.v.px .ga-fl button[aria-pressed='true'] {
+  background: #002f5b;
+  color: #fff;
+  box-shadow: none;
+}
+.v.px .ga-cs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.4vw, 32px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .ga-c {
+  position: relative;
+  display: block;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #0b2b52;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .ga-c img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v.px .ga-c:hover img {
+  transform: scale(1.05);
+}
+.v.px .ga-c:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 23, 48, 0) 55%, rgba(0, 23, 48, 0.88) 100%);
+}
+.v.px .ga-c > span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: clamp(16px, 2vw, 28px);
+  font:
+    600 clamp(14px, 1.3vw, 17px)/1.4 'DM Sans',
+    sans-serif;
+  color: #fff;
+}
+.v.px .ga-c .ph {
+  display: inline-block;
+  margin-right: 2px;
+}
+@media (max-width: 900px) {
+  .v.px .ga-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+  .v.px .ga-cs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .v.px .ga-c {
+    border-radius: 20px;
+  }
+  .v.px .ga-c > span {
+    padding: 12px;
+    font-size: 12px;
+  }
+}
+.v.px .al-w {
+  display: grid;
+  gap: clamp(40px, 5vw, 72px);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.v.px .al-g {
+  display: grid;
+  gap: clamp(14px, 2vw, 28px);
+}
+.v.px .al-n {
+  text-align: center;
+  font:
+    600 13px 'DM Sans',
+    sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #9a7a3f;
+}
+.v.px .al-r1,
+.v.px .al-r2 {
+  display: grid;
+  gap: clamp(14px, 2vw, 28px);
+}
+.v.px .al-r2 {
+  grid-template-columns: 1fr 1fr;
+}
+.v.px .al-p {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #e9eef4;
+  cursor: pointer;
+  box-shadow: 0 30px 60px -40px rgba(11, 43, 82, 0.5);
+}
+.v.px .al-r1 .al-p {
+  aspect-ratio: 16/10;
+}
+.v.px .al-r2 .al-p {
+  aspect-ratio: 4/5;
+}
+.v.px .al-p img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v.px .al-p:hover img {
+  transform: scale(1.03);
+}
+.v.px .al-st {
+  display: grid;
+  gap: 22px;
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+.v.px .al-st p {
+  font:
+    500 clamp(22px, 2.4vw, 32px)/1.35 var(--hf),
+    serif;
+  color: #0b2b52;
+}
+.v.px .al-rv .wp-pc p {
+  font-size: clamp(28px, 3.6vw, 52px);
+  line-height: 1.12;
+}
+.v.px .al-fa {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 40px;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0;
+}
+.v.px .al-fa dt {
+  font:
+    600 12px 'DM Sans',
+    sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9a7a3f;
+}
+.v.px .al-fa dd {
+  margin: 4px 0 0;
+  font:
+    500 16px 'DM Sans',
+    sans-serif;
+  color: #2a3a52;
+}
+.v.px .al-fa div {
+  text-align: center;
+}
+.v.px .al-bt {
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+.v.px .al-bt .px-btn.line {
+  color: #002f5b;
+  border: 1px solid #002f5b;
+  background: transparent;
+}
+.v.px .al-bt .px-btn.line:hover {
+  background: #002f5b;
+  color: #fff;
+}
+.v.px .al-hero .wp-hc h1 {
+  max-width: 20ch;
+  font-size: clamp(32px, 4.6vw, 68px);
+}
+@media (max-width: 700px) {
+  .v.px .al-p {
+    border-radius: 20px;
+  }
+  .v.px .al-r1 .al-p {
+    aspect-ratio: 4/5;
+  }
+}
