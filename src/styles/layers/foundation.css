@@ -151,7 +151,7 @@ body {
 .stage {
   position: sticky;
   top: 0;
-  height: var(--vh);
+  height: var(--vh-live);
   overflow: hidden;
 }
 .still .hero {
@@ -163,7 +163,7 @@ body {
 .pin {
   position: sticky;
   top: 0;
-  height: var(--vh);
+  height: var(--vh-live);
   overflow: hidden;
 }
 .still .pin {
@@ -521,7 +521,7 @@ form input {
 .wpin {
   position: sticky;
   top: 0;
-  height: var(--vh);
+  height: var(--vh-live);
   overflow: hidden;
 }
 .wheel {

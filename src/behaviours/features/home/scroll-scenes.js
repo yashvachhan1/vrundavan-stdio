@@ -3,7 +3,10 @@ const cl = (v) => Math.max(0, Math.min(1, v));
 /** Scenes tied to the scroll position: the opening, the sideways photo strip and the curved reel wall. */
 export function scrollScenes(ctx) {
   const { mq } = ctx;
-  let last = '';
+  const touch = window.matchMedia('(pointer: coarse)');
+  let last = '',
+    trackFor = '',
+    track = 0;
   ctx.frames.push(({ root, still, vh, vw }) => {
     root.querySelectorAll('[data-scrub]').forEach((el) => {
       const r = el.getBoundingClientRect();
@@ -23,8 +26,15 @@ export function scrollScenes(ctx) {
       strip = root.querySelector('[data-strip]');
     if (st && strip) {
       const dist = Math.max(0, strip.scrollWidth - vw);
-      st.style.height = still ? '' : vh + dist + 'px';
-      const qt = still ? 0 : cl(-st.getBoundingClientRect().top / Math.max(1, dist));
+      // The photos are as tall as the screen, so the strip gets wider when a phone hides
+      // its address bar. The section keeps the length it had, or the page would jump.
+      const size = vh + '|' + vw;
+      if (!still && (!touch.matches || size !== trackFor)) {
+        trackFor = size;
+        track = Math.max(0, Math.round((strip.scrollWidth * vh) / strip.clientHeight) - vw);
+      }
+      st.style.height = still ? '' : vh + track + 'px';
+      const qt = still ? 0 : cl(-st.getBoundingClientRect().top / Math.max(1, track));
       const q = qt;
       const k = q + '|' + dist;
       if (k !== last) {
